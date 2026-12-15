@@ -1,43 +1,181 @@
 # CTO Cloud Cost Optimization Scanner
 
-## Overview
+## Executive Overview
 
-The CTO Cloud Cost Optimization Scanner is an AI-powered FinOps Decision Intelligence Platform designed to identify cloud cost optimization opportunities, quantify savings potential, prioritize remediation efforts, and deliver executive-ready reporting.
+The CTO Cloud Cost Optimization Scanner is an AI-powered FinOps Decision Intelligence Platform that identifies cloud cost optimization opportunities, estimates savings potential, prioritizes operational risks, and delivers executive-ready analytics through an interactive dashboard.
+
+The solution combines automated evidence analysis, FinOps scoring, risk assessment, provider comparison, and executive reporting to support cloud cost governance and technology leadership decision-making.
 
 ---
 
-## Key Features
+## Business Problem
 
-- Executive KPI Dashboard
-- Cloud Savings Pipeline Analytics
-- Risk Assessment Dashboard
-- Provider Optimization Rankings
-- Cost Optimization Opportunity Scoring
-- Executive Decision Support Reporting
-- Downloadable Executive Reports
+Organizations often struggle to:
+
+- Identify cloud cost optimization opportunities quickly
+- Prioritize remediation efforts across multiple cloud providers
+- Quantify potential savings
+- Communicate findings to executive leadership
+- Maintain visibility into operational and financial risk
+
+The CTO Cloud Cost Optimization Scanner addresses these challenges through automated analysis and executive reporting.
+
+---
+
+## Solution Features
+
+### Executive KPI Dashboard
+
+Provides visibility into:
+
+- Estimated Savings Pipeline
+- Critical Findings
+- Average FinOps Score
+- Total Findings
+
+### Executive Risk Dashboard
+
+Highlights:
+
+- High Risk Findings
+- Medium Risk Findings
+- Low Risk Findings
+
+### Financial Optimization Analytics
+
+Prioritizes:
+
+- Cloud cost optimization opportunities
+- Estimated savings potential
+- Executive action recommendations
+
+### Provider Comparison Matrix
+
+Supports comparative analysis of:
+
+- AWS
+- Azure
+- Google Cloud
+- IBM Cloud
+
+### Optimization Opportunity Ranking
+
+Ranks findings according to:
+
+- FinOps Score
+- Executive Priority
+- Savings Potential
+- Estimated Savings
+
+### Detailed Findings Repository
+
+Provides:
+
+- Finding summaries
+- Business impact analysis
+- Recommended actions
+- Evidence traceability
+
+### Executive Reporting
+
+Allows leadership teams to:
+
+- Review optimization opportunities
+- Assess risk exposure
+- Download management reports
+
+---
+
+## Dashboard Components
+
+### Executive Summary
+
+Summarizes:
+
+- Total findings
+- Critical findings
+- Estimated savings pipeline
+- Executive action priorities
+
+### Savings Pipeline by Provider
+
+Visualizes estimated savings opportunities across cloud providers.
+
+### Risk Dashboard
+
+Displays risk distribution across identified findings.
+
+### Top Cost Optimization Opportunities
+
+Highlights the highest-value optimization opportunities.
+
+### Provider Comparison Matrix
+
+Compares providers by:
+
+- Estimated savings
+- Average FinOps score
+
+### Provider Optimization Ranking
+
+Ranks providers by optimization potential.
+
+### Detailed Findings
+
+Provides detailed insight into:
+
+- Findings
+- Business impact
+- Recommended actions
+- Supporting evidence
 
 ---
 
 ## Technology Stack
 
+### Programming Language
+
 - Python
+
+### Dashboard Framework
+
 - Streamlit
-- Plotly
+
+### Analytics
+
 - Pandas
-- JSON Data Processing
+- JSON Processing
+
+### Data Visualization
+
+- Plotly
+
+### Data Collection
+
+- Requests
 
 ---
 
-## Business Value
+## Project Architecture
 
-This solution enables technology leaders to:
-
-- Reduce cloud spend
-- Identify risk exposure
-- Prioritize optimization initiatives
-- Improve FinOps governance
-- Deliver executive reporting
-
+```text
+Cloud Provider Sources
+          │
+          ▼
+Evidence Collection
+          │
+          ▼
+Evidence Analysis Layer
+          │
+          ▼
+FinOps Scoring Engine
+          │
+          ▼
+Executive Intelligence Dashboard
+          │
+          ▼
+Management Reporting
+```
 ---
 
 ## Installation
@@ -48,7 +186,13 @@ Clone the repository:
 git clone https://github.com/girlscouts1040-star/Nina-Wilson-Work-Samples.git
 ```
 
-Install the requirements:
+Navigate to the project:
+
+```bash
+cd "CTO Cloud Cost Optimization Scanner"
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -60,54 +204,85 @@ Launch the dashboard:
 streamlit run app_white_v1.py
 ```
 
-## Dashboard Components
+---
 
-### Executive KPI Dashboard
+## Requirements
 
-Provides leadership visibility into:
+The project currently uses:
 
-- Total Savings Pipeline
-- Critical Findings
-- Average FinOps Score
-- Total Findings
-
-### Savings Pipeline Analytics
-
-Evaluates estimated savings opportunities across:
-
-- AWS
-- Azure
-- Google Cloud
-- IBM Cloud
-
-### Risk Dashboard
-
-Highlights optimization risks by severity.
-
-### Provider Optimization Ranking
-
-Ranks providers by total optimization opportunity.
-
-### Detailed Findings
-
-Provides actionable recommendations and business impact analysis.
+```text
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.1
+requests==2.34.2
+```
 
 ---
 
 ## Screenshots
 
-Add screenshots in the `/screenshots` folder and reference them here.
+Add dashboard screenshots to the `/screenshots` directory and reference them below.
 
-Example:
+### Executive Dashboard
 
 ![Executive Dashboard](screenshots/executive_dashboard.png)
+
+### Savings Pipeline
+
+![Savings Pipeline](screenshots/savings_pipeline.png)
+
+### Provider Comparison
+
+![Provider Comparison](screenshots/provider_comparison.png)
+
+### Cost Optimization Opportunities
+
+![Opportunities](screenshots/top_opportunities.png)
+
+---
+
+## Business Value
+
+This platform helps technology leaders:
+
+- Improve cloud cost visibility
+- Reduce cloud spend
+- Identify high-priority optimization efforts
+- Prioritize executive action
+- Support FinOps governance initiatives
+- Deliver executive reporting
+
+---
+
+## Future Enhancements
+
+Planned enhancements include:
+
+- Historical trend analysis
+- Month-over-month KPI tracking
+- Provider risk ranking analytics
+- Automated report distribution
+- Additional cloud provider integrations
 
 ---
 
 ## Author
 
-Nina Wilson
+### Nina Wilson
 
 Strategic Finance Transformation Consultant
 
-FINTECH | PMO Governance | Business Intelligence | Operational Analytics
+Specializing in:
+
+- Fintech
+- PMO Governance
+- Operational Analytics
+- Business Intelligence
+- Executive Reporting
+- AI-Enabled Decision Support
+
+---
+
+## License
+
+This project is intended for portfolio, demonstration, and educational purposes.
