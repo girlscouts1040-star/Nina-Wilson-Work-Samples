@@ -176,6 +176,10 @@ Executive Intelligence Dashboard
           ▼
 Management Reporting
 ```
+## Solution Architecture
+
+![Solution Architecture](architecture/architecture_diagram.png)
+
 ---
 
 ## Installation
