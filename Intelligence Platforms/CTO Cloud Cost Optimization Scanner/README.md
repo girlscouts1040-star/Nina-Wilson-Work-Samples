@@ -40,6 +40,26 @@ This solution enables technology leaders to:
 
 ---
 
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/girlscouts1040-star/Nina-Wilson-Work-Samples.git
+```
+
+Install the requirements:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch the dashboard:
+
+```bash
+streamlit run app_white_v1.py
+```
+
 ## Dashboard Components
 
 ### Executive KPI Dashboard
