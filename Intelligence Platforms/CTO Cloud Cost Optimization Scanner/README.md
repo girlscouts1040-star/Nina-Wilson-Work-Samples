@@ -254,6 +254,9 @@ This platform helps technology leaders:
 
 ---
 
+<img width="4032" height="689" alt="image" src="https://github.com/user-attachments/assets/e54e5a19-89c3-4f1d-98fa-e99032e84b84" />
+
+
 ## Future Enhancements
 
 Planned enhancements include:
