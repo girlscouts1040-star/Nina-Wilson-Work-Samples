@@ -178,7 +178,7 @@ Management Reporting
 ```
 ## Solution Architecture
 
-![Solution Architecture](architecture/architecture_diagram.png)
+![CTO Cloud Cost Optimization Scanner Architecture](Architecture/architecture_diagram.png)
 
 ---
 
@@ -223,25 +223,50 @@ requests==2.34.2
 
 ---
 
-## Screenshots
-
-Add dashboard screenshots to the `/screenshots` directory and reference them below.
+## Dashboard Screenshots
 
 ### Executive Dashboard
 
-![Executive Dashboard](screenshots/executive_dashboard.png)
+Provides visibility into:
 
-### Savings Pipeline
+- Estimated Savings Pipeline
+- Critical Findings
+- Average FinOps Score
+- Total Findings
 
-![Savings Pipeline](screenshots/savings_pipeline.png)
+![Executive Dashboard](Screenshots/executive_dashboard.png)
 
-### Provider Comparison
+---
 
-![Provider Comparison](screenshots/provider_comparison.png)
+### Savings Pipeline Analytics
 
-### Cost Optimization Opportunities
+Visualizes estimated cloud optimization opportunities across providers.
 
-![Opportunities](screenshots/top_opportunities.png)
+![Savings Pipeline](Screenshots/savings_pipeline.png)
+
+---
+
+### Provider Comparison Matrix
+
+Compares providers by:
+
+- Estimated Savings
+- Average FinOps Score
+- Optimization Opportunity
+
+![Provider Comparison Matrix](Screenshots/provider_comparison.png)
+
+---
+
+### Top Cost Optimization Opportunities
+
+Ranks optimization initiatives based on:
+
+- FinOps Score
+- Executive Priority
+- Estimated Savings
+
+![Top Opportunities](Screenshots/top_opportunities.png)
 
 ---
 
