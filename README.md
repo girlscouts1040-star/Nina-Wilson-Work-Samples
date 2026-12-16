@@ -1,324 +1,167 @@
-****Nina Wilson Work Samples Portfolio**** 
+# Repository Portfolio
 
-***Financial Transformation | Business Intelligence | Process Improvement | PMO Governance***
+This repository contains selected work products, dashboards, architecture solutions, AI platforms, financial models, and process optimization frameworks that demonstrate the intersection of financial management, business intelligence, operational governance, and applied artificial intelligence.
 
-Welcome to my professional portfolio of financial Transformation, Business Intelligence, process optimization, and governance solutions. 
+---
 
-This repository contains selected work products that demonstrate my ability to transform complex business challenges into structured, actionable solutions that improve decision-making, operational efficiency, audit readiness, and organizational performance. 
+# Featured Solutions
 
-My experience spans financial planning and analysis, executive reporting, process documentation, workflow design, project management office (PMO) governance, and business transformation initiatives. The examples included here reflect a practical, business-focused Approach to solving real-world operational and financial problems. 
+## Intelligence Platforms
 
-**Professional Expertise**
+### CTO Cloud Cost Optimization Scanner
 
-Financial Planning & Analysis (FP&A)
+Location:
 
--Cash Flow Forecasting
--Financial Modeling
--Budget Development
--Scenario Analysis 
--Variance Analysis 
--Strategic Planning Support 
+[Intelligence Platforms/CTO Cloud Cost Optimization Scanner](./Intelligence%20Platforms/CTO%20Cloud%20Cost%20Optimization%20Scanner)
 
-Business Intelligence & Analytics
+Business Impact:
 
--Power BI Dashboard Development
--Executive Reporting
--KPI Design
--Data Modeling
--Data Visualization
--Operational Analytics
+- Identifies cloud cost optimization opportunities
+- Estimates savings potential
+- Prioritizes cloud risks
+- Supports executive decision making
+- Delivers AI-powered FinOps intelligence
 
-Process Improvement & Governance
+Key Technologies:
 
--Process Mapping
--Workflow Optimization
--SOP Development
--Internal Controls Design
--Policy Documentation
--Audit Readiness 
+- Python
+- Streamlit
+- Plotly
+- OpenAI
+- AI-Assisted Analytics
 
-Progam & Project Management
+---
 
--PMO Governance
--Risk Management
--Stakeholder Communication
--Project Planning
--Change Management
--Cross-Functional Coordination
+## AI Agents
 
-***Repository Contents***
+### Buzz Lead Desk
 
-**Financial Models** 
-Business Case Story: Archtech Cash Flow Forecasting Model
+Location:
 
-An integrated financial forecasting solution designed to help business leaders understand future cash availability, assess operational decisions, and support strategic growth planning. 
+[AI Agents/Buzz Lead Desk](./AI%20Agents/Buzz%20Lead%20Desk)
 
-Primary Focus Areas
--Cash flow forecasting 
--Working capital management
--Scenario planning
--Growth strategy evaluation 
--Capital investment analysis 
+Business Impact:
 
-Tools Used 
--Microsoft Excel 
--Financial Modeling
--Forecasting Techniques
--Scenario Analysis 
+- Automates lead intelligence workflows
+- Reduces manual research effort
+- Improves content consistency
+- Accelerates business development activities
+- Demonstrates multi-agent orchestration
 
-Business Case Story: Auditable Automation LLC Model
+Key Technologies:
 
-A decision-support tool that helps service businesses translate project complexity and expected value into tiered pricing recommendations.
+- Hostinger VPS
+- Ubuntu 24.04
+- Docker
+- Buzz
+- OpenAI Codex CLI
 
-Primary Focus Areas
--Analyzes cost categories  
--Calculates revenue, profit, and margins 
--Weighted-scoring matrix 
--Cost saving evaluation 
--Profitability analysis 
+---
 
-Tools Used 
--Microsoft Excel 
--Financial Modeling
--Profitability Techniques
--Sensitivity Analysis 
+## Financial Models
 
-**Business Intelligence Dashboards** 
+Location:
 
-Business Case Story: Cold as Ice Bakery Performance Dashboard 
+[Financial Models](./Financial%20Models)
 
-An executive reporting dashboard designed to provide leadership with visibility into sales performance, profitability, operational trends, and key business metrics. 
+Business Impact:
 
-Business Challenge
+- Supports strategic planning
+- Improves forecasting accuracy
+- Evaluates profitability scenarios
+- Assists executive financial decision making
 
-Business leaders required a consolidated reporting solution capable of transforming transactional sales data into actionable performance insights. 
+Representative Work:
 
-Solution 
+- Cash Flow Forecasting Models
+- Pricing Strategy Models
+- Profitability Analysis Frameworks
 
-Developed an executive dashboard that centralizes critical operational and financial metrics, enabling informed decision-making through real-time performance visibility. 
+---
 
-Key Features 
+## Power BI Solutions
 
--Revenue trend analysis 
--Product performance tracking
--KPI monitoring
--Executive summary reporting
--Interactive visualizations 
+Location:
 
-Business Value 
+[Power BI](./Power%20BI)
 
--Improved reporting efficiency
--Increased operational transparency 
--Enhanced data-driven decision making 
+Business Impact:
 
-Tools Used
+- Visualizes operational performance
+- Improves executive reporting
+- Accelerates insight generation
+- Enhances KPI governance
 
--Power BI 
--Power Query 
--Data Modeling 
--DAX
+Representative Work:
 
-Business Case Story: ERP vs Procurement ULO Reconciliation Dashboard 
+- Executive Performance Dashboards
+- ERP Reconciliation Reporting
+- Operational Analytics
 
-A reconciliation and oversight dashboard designed to improve visibility into financial discrepancies between ERP systems and procurement records. 
+---
 
-Business Challenge
+## Process Documentation & Governance
 
-Organizations often struggle to identify and reconcile differences between procurement obligations and financial system reporting. 
+Location:
 
-Solution 
+[Process Documentation-Workflows](./Process%20Documentation-Workflows)
 
-Developed an analytical Dashboard that highlights mismatches between financial and procurement data, enabling faster issue identification and resolution. 
+Business Impact:
 
-Key Features 
+- Reduces operational ambiguity
+- Improves governance compliance
+- Enhances audit readiness
+- Accelerates training and onboarding
 
--Obligation reconciliation 
--Exception reporting
--Variance analysis 
--Data quality monitoring 
--Executive reporting
+Representative Work:
 
-Business Value 
+- Finance Decision Trees
+- Process Flow Diagrams
+- Workflow Standardization Frameworks
 
--Improved financial accuracy
--Enhanced accountability 
--Reduced reconciliation effort 
--Increased audit readiness 
+---
 
-Tools Used
+# Core Areas of Expertise
 
--Power BI 
--Power Query 
--Financial Analysis
--Data Validation 
+### Financial Management
 
-Business Case Story: Games Unlimited Performance Dashboard 
+- FP&A
+- Financial Modeling
+- Forecasting
+- Budgeting
+- Profitability Analysis
+- Strategic Planning
 
-A business intelligence solution designed to convert sales and operational data into actionable business insights for leadership and operational teams. 
+### Business Intelligence
 
-Business Challenge
+- Power BI
+- KPI Design
+- Executive Reporting
+- Data Modeling
+- Operational Analytics
 
-Decision-makers lacked centralized visibility into performance drivers and operational trends. 
+### Process Improvement
 
-Solution 
+- Process Mapping
+- SOP Development
+- Governance Design
+- Internal Controls
+- Audit Readiness
 
-Designed a dashboard that consolidates multiple data sources into a single reporting environment, allowing stakeholders to monitor performance and identify improvement opportunities. 
+### Artificial Intelligence
 
-Key Features 
+- AI Agents
+- Multi-Agent Systems
+- Decision Intelligence Platforms
+- Workflow Automation
+- AI-Assisted Analytics
 
--Sales performance metrics 
--Trend analysis 
--KPI tracking 
--Comparative reporting 
--Interactive filtering 
+---
 
-Business Value 
+# Portfolio Philosophy
 
--Faster reporting cycles 
--Better operational awareness 
--Improved business planning 
+My work focuses on a simple principle:
 
-Tools Used
+**Use technology, analytics, and process design to improve the quality and speed of business decision making.**
 
--Power BI 
--Data Analytics  
--Dashboard Design 
--KPI Development 
-
-**Process Documentation** 
-
--Financial AI Decision Tree
-
-A structured decision-support framework designed to help finance professionals apply consistent logic when evaluating financial transactions, accounting treatment, and business decisions. 
-
-Business Challenge 
-
-Organizations often experience inconsistency in decision-making due to unclear processes, varying interpretations, and undocumented guidance. 
-
-Solution
-
-Created a visual decision-tree framework that standardizes evaluation criteria and improves consistency across financial operations. 
-
-Key Features 
-
--Standardized decision pathways 
--Proces visualization
--Governance support
--Training aid
--Risk reduction 
-
-Business Value 
-
--Improved consistency 
--Reduced decision ambiguity 
--Enhanced compliance and governance 
-
-Tools Used 
-
--Process Mapping
--Decision Modeling
--Workflow Design 
-
--Meta Finance Process FLow Diagrams
-
-Comprehensive process maps designed to document and improve finance-related workflows. 
-
-Business Challenge 
-
-Complex financial operations often rely on undocumented tribal knowledge, creating inefficiencies and operational risk. 
-
-Solution
-
-Developed process flow diagrams that clearly document workflow activities, decision points, responsibilities, and handoffs. 
-
-Key Features 
-
--End-to-end process visualization 
--Role accountability mapping 
--Workflow standardization 
--Operational documentation 
--Process optimization support 
-
-Business Value 
-
--Improved process clarity 
--Reduced training time 
--Enhanced knowledge transfer 
--Increased operational consistency 
-
-Tools Used 
-
--Process Mapping
--Workflow Documentation 
--Business Analysis 
-
--Organizational Change & Policy Documentation
-
-Documentation and governance materials supporting organizational transformation, policy adoption, and process standardization initiatives. 
-
-Business Challenge 
-
-Organizations undergoing transformation require clear communication, documented controls, and structured governance frameworks.  
-
-Solution
-
-Created policy documents, process guides, workflow documentaTion, and change management materials to support successful transformation efforts. 
-
-Key Features 
-
--Policy documentation 
--Procedure development 
--Governance frameworks 
--Process controls 
--Change management support 
-
-Business Value 
-
--Improved compliance 
--Increased organizational alignment 
--Better process adoption 
--Stronger governance 
-
-Tools Used 
-
--Technical Writing 
--Governance Design 
--Change Management 
--Process Documentation 
-
-**Business Outcomes Enabled**
-
-The solutions showcased in this repository are designed to help organizations: 
-
--Improve financial forecsting accuracy 
--Strengthen internal controls
--Increase audit readiness 
--Improve executive decision-making
--Accelerate reporting processes 
--Enhanced operational transparency 
--Standardize business processes
--Reduce process inefficiencies 
--Improve governance and accountability
--Support organiational transformation intiatives 
-
-**Technologies & Platforms**
-
--Microsoft Excel 
--Power BI
--Power Query
--DAX
--Visio
--Process Mapping Tools
--Microsoft Office Suite 
--Data Modeling Techniques
--Financial Forecasting Methologies 
-
-**About the Author**
-
-Nina Wilson is a financial transformation and business operations professional specializing in financial planning and analysis, business intelligence, process optimization, PMO governance, and organizational transformation. 
-
-Her work focuses on delivering audit-ready financial models, executive reporting solutions, process improvement frameworks, and governance structures that enable organizations to make confident, data-drive decisions while improving operational performance. 
-
-**Connect**
-
-Thank you for visiting this portfolio. These work samples represent my commitment to solving complex business challenges through structured analysis, thoughtful design, and practical business solutions that create measurable value. 
+Whether through executive dashboards, financial models, process governance frameworks, or AI-enabled decision support systems, each project in this repository is designed to create measurable business value through structure, visibility, and actionable insight.
