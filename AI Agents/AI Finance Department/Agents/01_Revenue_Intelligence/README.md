@@ -99,7 +99,6 @@ A separate inactive demo specification describes a synthetic revenue scenario:
 | Downstream financial release | BLOCKED |
 
 No productivity savings or financial improvements are claimed as measured outcomes.
-
 ## Intended Business Value
 
 - Reduce repetitive forecast preparation and review work.
