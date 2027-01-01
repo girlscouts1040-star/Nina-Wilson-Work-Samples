@@ -110,14 +110,25 @@ No productivity savings or financial improvements are claimed as measured outcom
 
 ## Screenshots and Architecture
 
-The public portfolio will include sanitized workflow visuals after review:
+The following captions are ready to accompany **sanitized screenshots** of the actual n8n canvas. Image references can be added once filenames and GitHub paths are confirmed; no screenshots are embedded or claimed as runtime evidence here.
 
-- Full Revenue Intelligence workflow canvas
-- Prepare Sales Forecast section
-- Validate Approval Scenario section
-- Report Review Outcome section
+### Screenshot 1: Revenue Intelligence Workflow Overview
 
-Images are not linked until their exact public paths and privacy checks are confirmed.
+**Caption:** *End-to-end view of the Revenue Intelligence Agent, organized into three controlled stages: Prepare Sales Forecast, Validate Approval Scenario, and Report Review Outcome. The workflow design connects financial-model preparation with calculation, exception routing, and downstream review boundaries.*
+
+### Screenshot 2: Prepare Sales Forecast
+
+**Caption:** *The preparation layer assembles customer-level sales forecasts, model assumptions, and profit-and-loss reference information into a consistent input structure. This stage establishes the financial context needed for subsequent calculations and reconciliation.*
+
+### Screenshot 3: Validate Approval Scenario
+
+**Caption:** *The validation layer checks revenue inputs and calculates the forecast under a controlled scenario. Reconciliation and variance rules help identify results that require additional investigation before any downstream action.*
+
+### Screenshot 4: Report Review Outcome
+
+**Caption:** *The review layer separates material exceptions from outcomes eligible for further handoff checks. Comparison controls provide an additional governance checkpoint; workflow routing alone does not constitute authenticated financial approval or authorize release.*
+
+**Evidence note:** These captions describe the visible workflow design. Any displayed synthetic amounts or test outcomes should be labeled *Illustrative / Synthetic*, and unexecuted expected outputs must be labeled *Expected, Not Executed*.
 
 ## Security and Portfolio Disclosure
 
