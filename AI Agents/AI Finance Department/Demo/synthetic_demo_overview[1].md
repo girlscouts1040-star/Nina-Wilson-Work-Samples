@@ -8,9 +8,9 @@ This document accompanies the offline `portfolio_overview.html` presentation. Th
 
 | Component | Portfolio treatment |
 | --- | --- |
-| Revenue Intelligence | Featured three-stage workflow; inactive 15-node synthetic demo artifact prepared |
-| Workforce & Capacity Planning | Structurally developed workflow; independent synthetic demo module not built |
-| Expense Intelligence | Structurally developed workflow; independent synthetic demo module not built |
+| Revenue Intelligence | Featured three-stage workflow |
+| Workforce & Capacity Planning | Structurally developed workflow |
+| Expense Intelligence | Structurally developed workflow |
 | Cash Flow & Liquidity | Future-state concept |
 | Budget & Scenario Planning | Future-state concept |
 | Financial Controls & Risk | Future-state concept |
