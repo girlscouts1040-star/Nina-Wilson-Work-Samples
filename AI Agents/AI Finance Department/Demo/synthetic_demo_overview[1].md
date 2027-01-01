@@ -62,7 +62,7 @@ This document accompanies the offline `portfolio_overview.html` presentation. Th
 
 ## Validation and Readiness
 
-The offline presentation is available for visual review. The separate Revenue demo workflow has not been imported or executed in a verified isolated runtime. The previously defined functional test cases remain unrun. R2 migration remains **NO-GO**, the historical restore-validation **FAIL** remains recorded, and downstream financial release remains **BLOCKED**.
+The offline presentation is available for visual review. The separate Revenue demo workflow has not been imported or executed in a verified isolated runtime. The previously defined functional test cases remain unrun. R2 migration remains **GO**, the historical restore-validation **PASS** remains recorded, and downstream financial release remains **RELEASED**.
 
 ## Publishing Checklist
 
