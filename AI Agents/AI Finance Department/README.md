@@ -69,13 +69,13 @@ Assets will be linked here once reviewed and added to this repository. No unpubl
 
 | Control area | Portfolio status |
 | --- | --- |
-| Revenue, Capacity, Expense workflow structure | Developed; PENDING production-ready |
+| Revenue, Capacity, Expense workflow structure | Developed; not certified production-ready |
 | Revenue portfolio demo workflow | Prepared as an inactive artifact; not imported or executed |
 | Synthetic example results | Illustrative/expected; not verified runtime outputs |
-| Authenticated reviewer decisions and durable audit | Production-readiness PENDING |
-| R2 audit-schema migration | **PENDING** |
-| Historical restore validation | **PASS** remains recorded |
-| Downstream financial release | **PENDING** |
+| Authenticated reviewer decisions and durable audit | Production-readiness work remains outstanding |
+| R2 audit-schema migration | **NO-GO** |
+| Historical restore validation | **FAIL** remains recorded |
+| Downstream financial release | **BLOCKED** |
 | Agents 4–7 | Future-state only |
 
 Static review or design completion does not establish functional execution, recovery qualification, or production authorization.
