@@ -108,27 +108,27 @@ No productivity savings or financial improvements are claimed as measured outcom
 - Improve transparency around exception routing and handoff decisions.
 - Provide a foundation for later Workforce & Capacity Planning integration.
 
-## Screenshots and Architecture
+## Architecture
 
 The following captions are ready to accompany **sanitized screenshots** of the actual n8n canvas. Image references can be added once filenames and GitHub paths are confirmed; no screenshots are embedded or claimed as runtime evidence here.
 
-### Screenshot 1: Revenue Intelligence Workflow Overview
+### Revenue Intelligence Workflow Overview
 
-**Caption:** *End-to-end view of the Revenue Intelligence Agent, organized into three controlled stages: Prepare Sales Forecast, Validate Approval Scenario, and Report Review Outcome. The workflow design connects financial-model preparation with calculation, exception routing, and downstream review boundaries.*
+*End-to-end view of the Revenue Intelligence Agent, organized into three controlled stages: Prepare Sales Forecast, Validate Approval Scenario, and Report Review Outcome. The workflow design connects financial-model preparation with calculation, exception routing, and downstream review boundaries.*
 
-### Screenshot 2: Prepare Sales Forecast
+### Prepare Sales Forecast
 
-**Caption:** *The preparation layer assembles customer-level sales forecasts, model assumptions, and profit-and-loss reference information into a consistent input structure. This stage establishes the financial context needed for subsequent calculations and reconciliation.*
+*The preparation layer assembles customer-level sales forecasts, model assumptions, and profit-and-loss reference information into a consistent input structure. This stage establishes the financial context needed for subsequent calculations and reconciliation.*
 
-### Screenshot 3: Validate Approval Scenario
+### Validate Approval Scenario
 
-**Caption:** *The validation layer checks revenue inputs and calculates the forecast under a controlled scenario. Reconciliation and variance rules help identify results that require additional investigation before any downstream action.*
+*The validation layer checks revenue inputs and calculates the forecast under a controlled scenario. Reconciliation and variance rules help identify results that require additional investigation before any downstream action.*
 
-### Screenshot 4: Report Review Outcome
+### Report Review Outcome
 
-**Caption:** *The review layer separates material exceptions from outcomes eligible for further handoff checks. Comparison controls provide an additional governance checkpoint; workflow routing alone does not constitute authenticated financial approval or authorize release.*
+*The review layer separates material exceptions from outcomes eligible for further handoff checks. Comparison controls provide an additional governance checkpoint; workflow routing alone does not constitute authenticated financial approval or authorize release.*
 
-**Evidence note:** These captions describe the visible workflow design. Any displayed synthetic amounts or test outcomes should be labeled *Illustrative / Synthetic*, and unexecuted expected outputs must be labeled *Expected, Not Executed*.
+**Evidence note:** Provided a descriptive overview of the visible workflow design. Any displayed synthetic amounts or test outcomes should be labeled *Illustrative / Synthetic*, and unexecuted expected outputs must be labeled *Expected, Not Executed*.
 
 ## Security and Portfolio Disclosure
 
